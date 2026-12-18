@@ -5,15 +5,16 @@
     "usd": 286500,
     "eur": 310420,
     "aed": 78881,
-    "ounce": 3673,
+    "ounce": 3633,
     "silverOunce": 42,
     "coinEmami": 253975000,
     "coinBahar": 248600000,
     "halfCoin": 132980000,
-    "quarterCoin": 71890000,
-    "gramCoin": 36000000
+    "quarterCoin": 71890000
   },
-  "updatedAt": "2026-12-18T08:18:24.655Z",
+  "updatedAt": "2026-12-18T15:07:01.552Z",
   "source": "TGJU",
-  "errors": {}
+  "errors": {
+    "gramCoin": "نرخ فعلی در صفحه پیدا نشد."
+  }
 }
