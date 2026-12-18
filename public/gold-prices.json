@@ -3,8 +3,9 @@
     "gold24": 33520700,
     "silver": 433830,
     "usd": 286500,
+    "eur": 310420,
     "aed": 78881,
-    "ounce": 3693,
+    "ounce": 3704,
     "silverOunce": 43,
     "coinEmami": 253975000,
     "coinBahar": 248600000,
@@ -12,9 +13,7 @@
     "quarterCoin": 71890000,
     "gramCoin": 36000000
   },
-  "updatedAt": "2026-12-17T23:09:36.790Z",
+  "updatedAt": "2026-12-18T02:13:57.610Z",
   "source": "TGJU",
-  "errors": {
-    "eur": "نرخ فعلی در صفحه پیدا نشد."
-  }
+  "errors": {}
 }
