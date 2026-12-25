@@ -1,7 +1,7 @@
 {
   "items": {
     "gold24": 33241600,
-    "silver": 418460,
+    "silver": 418420,
     "usd": 289710,
     "eur": 311220,
     "aed": 79234,
@@ -13,7 +13,7 @@
     "quarterCoin": 72270000,
     "gramCoin": 36000000
   },
-  "updatedAt": "2026-12-25T14:39:49.246Z",
+  "updatedAt": "2026-12-25T20:06:15.745Z",
   "source": "TGJU",
   "errors": {}
 }
