@@ -1,11 +1,11 @@
 {
   "items": {
     "gold24": 33678000,
-    "silver": 407990,
+    "silver": 411920,
     "usd": 293500,
     "eur": 312910,
     "aed": 80323,
-    "ounce": 3517,
+    "ounce": 3524,
     "silverOunce": 40,
     "coinEmami": 254765000,
     "coinBahar": 248475000,
@@ -13,7 +13,7 @@
     "quarterCoin": 71970000,
     "gramCoin": 37000000
   },
-  "updatedAt": "2026-12-30T17:39:24.888Z",
+  "updatedAt": "2026-12-30T22:57:17.583Z",
   "source": "TGJU",
   "errors": {}
 }
